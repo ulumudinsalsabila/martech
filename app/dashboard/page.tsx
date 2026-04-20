@@ -135,7 +135,6 @@ export default function AdminDashboard() {
                 <YAxis />
                 <Tooltip />
                 <Legend />
-                
                 <Bar dataKey="sales" fill="#7c3aed" />
                 <Bar dataKey="target" fill="#e5e7eb" />
               </BarChart>
